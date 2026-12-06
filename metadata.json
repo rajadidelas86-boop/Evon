@@ -1,0 +1,6 @@
+{
+  "name": "WideSpace Facilities",
+  "description": "WideSpace Facilities provides integrated commercial cleaning, technical maintenance and facilities management services across multiple industries in the UAE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
